@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo Insertar Imágenes en HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f5f5f5;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            border-bottom: 3px solid #e74c3c;
+            padding-bottom: 10px;
+        }
+        
+        h2 {
+            color: #e74c3c;
+            margin-top: 30px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        h3 {
+            color: #c0392b;
+        }
+        
+        .code {
+            background-color: #34495e;
+            color: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        .example {
+            background-color: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .tip {
+            background-color: #fef9e7;
+            padding: 12px;
+            border-left: 4px solid #f39c12;
+            margin: 15px 0;
+        }
+        
+        .image-demo {
+            border: 2px dashed #3498db;
+            padding: 15px;
+            margin: 20px 0;
+            background-color: #f8f9fa;
+        }
+        
+        .demo-img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .box {
+            flex: 1;
+            min-width: 200px;
+            background: white;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #7f8c8d;
+            font-size: 0.9em;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+        }
+        
+        .note {
+            background-color: #e8f6f3;
+            padding: 10px;
+            border-left: 4px solid #1abc9c;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Cómo Insertar Imágenes en HTML</h1>
+    
+    <p>Las imágenes son elementos esenciales en cualquier página web. Aprende a insertarlas correctamente usando HTML.</p>
+    
+    <h2>Sintaxis Básica</h2>
+    <p>Para insertar una imagen usamos la etiqueta <code>&lt;img&gt;</code>:</p>
+    
+    <div class="code">
+&lt;img src="ruta/a/la/imagen.jpg" alt="Descripción de la imagen"&gt;
+    </div>
+    
+    <p>Donde:</p>
+    <ul>
+        <li><strong>src</strong>: Especifica la ruta (URL) de la imagen</li>
+        <li><strong>alt</strong>: Proporciona texto alternativo para accesibilidad</li>
+    </ul>
+    
+    <div class="example">
+        <h3>Ejemplo de imagen insertada:</h3>
+        <img src="https://via.placeholder.com/300x150?text=Imagen+de+Ejemplo" alt="Ejemplo de imagen placeholder" class="demo-img">
+        <p>Esta es una imagen de ejemplo usando un servicio de placeholder.</p>
+    </div>
+    
+    <h2>Atributos Importantes de Imágenes</h2>
+    
+    <div class="container">
+        <div class="box">
+            <h3>width y height</h3>
+            <p>Definen el ancho y alto de la imagen:</p>
+            <div class="code">
+&lt;img src="foto.jpg" alt="Mi foto" width="200" height="150"&gt;
+            </div>
+        </div>
+        
+        <div class="box">
+            <h3>title</h3>
+            <p>Texto que aparece al pasar el cursor:</p>
+            <div class="code">
+&lt;img src="foto.jpg" alt="Mi foto" title="Esta es mi foto"&gt;
+            </div>
+        </div>
+    </div>
+    
+    <div class="tip">
+        <strong>Tip:</strong> Es buena práctica especificar siempre el atributo <code>alt</code> para mejorar la accesibilidad y el SEO.
+    </div>
+    
+    <h2>Rutas de Imágenes</h2>
+    
+    <h3>Imágenes en la misma carpeta</h3>
+    <div class="code">
+&lt;img src="logo.png" alt="Logo"&gt;
+    </div>
+    
+    <h3>Imágenes en subcarpetas</h3>
+    <div class="code">
+&lt;img src="imagenes/foto.jpg" alt="Foto"&gt;
+    </div>
+    
+    <h3>Imágenes en carpeta superior</h3>
+    <div class="code">
+&lt;img src="../foto.jpg" alt="Foto"&gt;
+    </div>
+    
+    <h3>Imágenes desde internet (URL absoluta)</h3>
+    <div class="code">
+&lt;img src="https://www.ejemplo.com/imagen.jpg" alt="Imagen web"&gt;
+    </div>
+    
+    <h2>Formatos de Imagen Comunes</h2>
+    
+    <div class="container">
+        <div class="box">
+            <h3>JPEG/JPG</h3>
+            <p>Ideal para fotografías. Soporta millones de colores pero tiene compresión con pérdida.</p>
+        </div>
+        
+        <div class="box">
+            <h3>PNG</h3>
+            <p>Buena calidad, soporta transparencias. Ideal para logos y gráficos.</p>
+        </div>
+        
+        <div class="box">
+            <h3>GIF</h3>
+            <p>Soporta animaciones. Limitado a 256 colores.</p>
+        </div>
+        
+        <div class="box">
+            <h3>SVG</h3>
+            <p>Imágenes vectoriales escalables sin pérdida de calidad.</p>
+        </div>
+    </div>
+    
+    <h2>Ejemplos Prácticos</h2>
+    
+    <div class="image-demo">
+        <h3>Imagen con tamaño específico</h3>
+        <div class="code">
+&lt;img src="https://via.placeholder.com/400x200" alt="Ejemplo tamaño" width="400" height="200"&gt;
+        </div>
+        <img src="https://via.placeholder.com/400x200?text=400+x+200" alt="Ejemplo de tamaño específico" class="demo-img">
+    </div>
+    
+    <div class="image-demo">
+        <h3>Imagen con borde y alineación</h3>
+        <div class="code">
+&lt;img src="https://via.placeholder.com/150" alt="Ejemplo" style="border: 3px solid #e74c3c; border-radius: 10px;"&gt;
+        </div>
+        <img src="https://via.placeholder.com/150?text=Redonda" alt="Ejemplo con estilo" style="border: 3px solid #e74c3c; border-radius: 10px; display: block; margin: 10px auto;">
+    </div>
+    
+    <div class="image-demo">
+        <h3>Imagen como enlace</h3>
+        <p>Puedes hacer que una imagen sea clickable:</p>
+        <div class="code">
+&lt;a href="https://www.ejemplo.com"&gt;
+    &lt;img src="logo.jpg" alt="Logo clickable"&gt;
+&lt;/a&gt;
+        </div>
+        <a href="#">
+            <img src="https://via.placeholder.com/100x50?text=Click+me" alt="Logo clickable" style="border: 1px solid #ccc; display: block; margin: 10px auto;">
+        </a>
+    </div>
+    
+    <h2>Imágenes Responsivas</h2>
+    
+    <p>Para que las imágenes se adapten a diferentes tamaños de pantalla:</p>
+    
+    <div class="code">
+&lt;img src="imagen-grande.jpg" alt="Imagen responsive" style="max-width: 100%; height: auto;"&gt;
+    </div>
+    
+    <div class="note">
+        <strong>Nota:</strong> Usar <code>max-width: 100%</code> y <code>height: auto</code> permite que la imagen se escale proporcionalmente en dispositivos móviles.
+    </div>
+    
+    <h2>Figure y Figcaption</h2>
+    
+    <p>Para imágenes con descripción o pie de foto:</p>
+    
+    <div class="code">
+&lt;figure&gt;
+    &lt;img src="grafico.jpg" alt="Gráfico de ventas"&gt;
+    &lt;figcaption&gt;Figura 1: Gráfico de ventas del último trimestre&lt;/figcaption&gt;
+&lt;/figure&gt;
+    </div>
+    
+    <div class="example">
+        <figure>
+            <img src="https://via.placeholder.com/300x150?text=Gráfico" alt="Gráfico de ejemplo" class="demo-img">
+            <figcaption style="text-align: center; font-style: italic; margin-top: 10px;">
+                Figura 1: Ejemplo de gráfico con descripción
+            </figcaption>
+        </figure>
+    </div>
+    
+    <h2>Buenas Prácticas</h2>
+    
+    <ul>
+        <li>Optimiza las imágenes para web (tamaño y calidad adecuados)</li>
+        <li>Usa siempre el atributo <code>alt</code> descriptivo</li>
+        <li>Para imágenes decorativas, usa <code>alt=""</code> vacío</li>
+        <li>Considera usar formatos modernos como WebP para mejor compresión</li>
+        <li>Usa imágenes responsive para dispositivos móviles</li>
+    </ul>
+    
+    <div class="tip">
+        <strong>Consejo final:</strong> Las imágenes mejoran mucho el atractivo visual de tu sitio web, pero recuerda optimizarlas para que no ralenticen la carga de la página.
+    </div>
+    
+    <footer>
+        <p>Guía básica de imágenes en HTML - Aprende a insertar y trabajar con imágenes en tus páginas web</p>
+    </footer>
+   <a href="index.html" target="_blank">index.html</a>
+   
+    
+</body>
+</html>

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo Crear Hipervínculos en HTML</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            color: #2575fc;
+            margin: 2rem 0 1rem;
+            border-bottom: 2px solid #eaeaea;
+            padding-bottom: 0.5rem;
+        }
+        
+        h3 {
+            color: #6a11cb;
+            margin: 1.5rem 0 0.5rem;
+        }
+        
+        .intro {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin: 2rem 0;
+        }
+        
+        .main-content {
+            flex: 3;
+            min-width: 300px;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .sidebar {
+            flex: 1;
+            min-width: 250px;
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .example {
+            background: #f0f8ff;
+            border-left: 4px solid #2575fc;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .tip {
+            background: #fff9e6;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .nav-links {
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .nav-links a {
+            text-decoration: none;
+            color: #2575fc;
+            display: block;
+            padding: 0.5rem;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        .nav-links a:hover {
+            background: #f0f5ff;
+        }
+        
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: #2575fc;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 5px;
+            text-decoration: none;
+            margin: 0.5rem 0;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: #1a5fd8;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Cómo Crear Hipervínculos en HTML</h1>
+            <p class="intro">Aprende a crear enlaces que conectan páginas web, documentos y recursos en Internet</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="content">
+            <main class="main-content">
+                <section id="introduccion">
+                    <h2>Introducción a los Hipervínculos</h2>
+                    <p>Los hipervínculos (también conocidos como enlaces o links) son elementos fundamentales en HTML que permiten conectar documentos web entre sí. Son la esencia de la World Wide Web, creando una red interconectada de información.</p>
+                    
+                    <p>Un hipervínculo puede dirigir a los usuarios a:</p>
+                    <ul>
+                        <li>Otra página web</li>
+                        <li>Una sección específica de la misma página</li>
+                        <li>Un archivo para descargar</li>
+                        <li>Una dirección de correo electrónico</li>
+                        <li>Un número de teléfono</li>
+                    </ul>
+                </section>
+                
+                <section id="sintaxis-basica">
+                    <h2>Sintaxis Básica</h2>
+                    <p>La etiqueta HTML para crear un hipervínculo es <code>&lt;a&gt;</code> (anchor o ancla). La sintaxis básica es:</p>
+                    
+                    <div class="code-block">
+                        &lt;a href="URL"&gt;Texto del enlace&lt;/a&gt;
+                    </div>
+                    
+                    <p>Donde:</p>
+                    <ul>
+                        <li><code>href</code>: Es el atributo que especifica la dirección URL del destino del enlace.</li>
+                        <li>El texto entre las etiquetas <code>&lt;a&gt;</code> y <code>&lt;/a&gt;</code> es lo que el usuario verá y podrá hacer clic.</li>
+                    </ul>
+                    
+                    <div class="example">
+                        <h3>Ejemplo:</h3>
+                        <div class="code-block">
+                            &lt;a href="https://www.ejemplo.com"&gt;Visitar Ejemplo.com&lt;/a&gt;
+                        </div>
+                        <p>Resultado: <a href="https://www.ejemplo.com" style="color: #2575fc;">Visitar Ejemplo.com</a></p>
+                    </div>
+                </section>
+                
+                <section id="tipos-enlaces">
+                    <h2>Tipos de Hipervínculos</h2>
+                    
+                    <h3>Enlaces Absolutos</h3>
+                    <p>Los enlaces absolutos contienen la URL completa, incluyendo el protocolo (http o https) y el dominio.</p>
+                    <div class="code-block">
+                        &lt;a href="https://www.google.com"&gt;Ir a Google&lt;/a&gt;
+                    </div>
+                    
+                    <h3>Enlaces Relativos</h3>
+                    <p>Los enlaces relativos apuntan a recursos dentro del mismo sitio web, usando rutas relativas a la ubicación actual.</p>
+                    <div class="code-block">
+                        &lt;a href="contacto.html"&gt;Página de Contacto&lt;/a&gt;<br>
+                        &lt;a href="carpeta/documento.pdf"&gt;Descargar PDF&lt;/a&gt;
+                    </div>
+                    
+                    <h3>Enlaces a Secciones de la Misma Página</h3>
+                    <p>Puedes crear enlaces que lleven a secciones específicas de la misma página usando el atributo <code>id</code>.</p>
+                    <div class="code-block">
+                        &lt;a href="#seccion1"&gt;Ir a la Sección 1&lt;/a&gt;<br>
+                        ...<br>
+                        &lt;h2 id="seccion1"&gt;Sección 1&lt;/h2&gt;
+                    </div>
+                    
+                    <h3>Enlaces de Correo Electrónico</h3>
+                    <p>Para crear un enlace que abra el cliente de correo predeterminado:</p>
+                    <div class="code-block">
+                        &lt;a href="mailto:correo@ejemplo.com"&gt;Enviar correo&lt;/a&gt;
+                    </div>
+                    
+                    <h3>Enlaces para Descargar Archivos</h3>
+                    <p>Usa el atributo <code>download</code> para forzar la descarga de un archivo:</p>
+                    <div class="code-block">
+                        &lt;a href="documento.pdf" download&gt;Descargar PDF&lt;/a&gt;
+                    </div>
+                </section>
+                
+                <section id="atributos-importantes">
+                    <h2>Atributos Importantes</h2>
+                    
+                    <h3>target</h3>
+                    <p>Especifica dónde abrir el documento enlazado:</p>
+                    <ul>
+                        <li><code>_self</code>: Abre en la misma ventana/pestaña (valor por defecto)</li>
+                        <li><code>_blank</code>: Abre en una nueva ventana/pestaña</li>
+                        <li><code>_parent</code>: Abre en el marco padre</li>
+                        <li><code>_top</code>: Abre en el cuerpo completo de la ventana</li>
+                    </ul>
+                    <div class="code-block">
+                        &lt;a href="https://www.ejemplo.com" target="_blank"&gt;Abrir en nueva pestaña&lt;/a&gt;
+                    </div>
+                    
+                    <h3>title</h3>
+                    <p>Proporciona información adicional cuando el usuario pasa el cursor sobre el enlace:</p>
+                    <div class="code-block">
+                        &lt;a href="https://www.ejemplo.com" title="Visita nuestro sitio web principal"&gt;Ejemplo.com&lt;/a&gt;
+                    </div>
+                    
+                    <h3>rel</h3>
+                    <p>Especifica la relación entre el documento actual y el documento enlazado. Es importante para SEO y seguridad:</p>
+                    <div class="code-block">
+                        &lt;a href="https://sitio-externo.com" rel="noopener noreferrer"&gt;Enlace externo&lt;/a&gt;
+                    </div>
+                </section>
+                
+                <section id="mejores-practicas">
+                    <h2>Mejores Prácticas</h2>
+                    
+                    <div class="tip">
+                        <h3>Texto descriptivo</h3>
+                        <p>Usa texto que describa claramente el destino del enlace. Evita textos genéricos como "hacer clic aquí".</p>
+                        <p><strong>No recomendado:</strong> <a href="#" style="color: #2575fc;">Haz clic aquí</a> para ver nuestro catálogo.</p>
+                        <p><strong>Recomendado:</strong> Consulta nuestro <a href="#" style="color: #2575fc;">catálogo de productos</a>.</p>
+                    </div>
+                    
+                    <div class="tip">
+                        <h3>Enlaces accesibles</h3>
+                        <p>Asegúrate de que los enlaces sean fácilmente identificables (generalmente subrayados y de color diferente). Proporciona suficiente contraste para usuarios con discapacidad visual.</p>
+                    </div>
+                    
+                    <div class="tip">
+                        <h3>Enlaces externos</h3>
+                        <p>Para enlaces a sitios externos, considera usar <code>target="_blank"</code> y <code>rel="noopener noreferrer"</code> para seguridad y mejor experiencia de usuario.</p>
+                    </div>
+                </section>
+                
+                <section id="ejemplo-completo">
+                    <h2>Ejemplo Completo</h2>
+                    <p>Aquí tienes un ejemplo que combina varios tipos de enlaces:</p>
+                    
+                    <div class="code-block">
+                        &lt;!DOCTYPE html&gt;<br>
+                        &lt;html&gt;<br>
+                        &lt;head&gt;<br>
+                        &nbsp;&nbsp;&lt;title&gt;Ejemplo de Enlaces&lt;/title&gt;<br>
+                        &lt;/head&gt;<br>
+                        &lt;body&gt;<br>
+                        &nbsp;&nbsp;&lt;h1&gt;Mi Página Web&lt;/h1&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;Visita &lt;a href="https://www.google.com" target="_blank"&gt;Google&lt;/a&gt; para buscar información.&lt;/p&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;Si tienes preguntas, &lt;a href="mailto:info@ejemplo.com"&gt;envíanos un correo&lt;/a&gt;.&lt;/p&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;&lt;a href="documento.pdf" download&gt;Descarga nuestro manual&lt;/a&gt;.&lt;/p&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;&lt;a href="#contacto"&gt;Ir a la sección de contacto&lt;/a&gt;.&lt;/p&gt;<br>
+                        &nbsp;&nbsp;&lt;h2 id="contacto"&gt;Contacto&lt;/h2&gt;<br>
+                        &nbsp;&nbsp;&lt;p&gt;Información de contacto...&lt;/p&gt;<br>
+                        &lt;/body&gt;<br>
+                        &lt;/html&gt;
+                    </div>
+                </section>
+                
+                <section id="practica">
+                    <h2>¡Ahora es tu turno!</h2>
+                    <p>Practica creando diferentes tipos de enlaces. Puedes usar un editor de texto simple como Notepad (Windows) o TextEdit (Mac) para escribir código HTML.</p>
+                    <p>Guarda el archivo con extensión .html y ábrelo en tu navegador para ver los resultados.</p>
+                    
+                    <a href="#introduccion" class="btn">Volver al inicio</a>
+                </section>
+            </main>
+            
+            <aside class="sidebar">
+                <h3>Navegación Rápida</h3>
+                <ul class="nav-links">
+                    <li><a href="#introduccion">Introducción</a></li>
+                    <li><a href="#sintaxis-basica">Sintaxis Básica</a></li>
+                    <li><a href="#tipos-enlaces">Tipos de Enlaces</a></li>
+                    <li><a href="#atributos-importantes">Atributos Importantes</a></li>
+                    <li><a href="#mejores-practicas">Mejores Prácticas</a></li>
+                    <li><a href="#ejemplo-completo">Ejemplo Completo</a></li>
+                    <li><a href="#practica">Practicar</a></li>
+                </ul>
+                
+                <h3>Recursos Adicionales</h3>
+                <ul class="nav-links">
+                    <li><a href="https://developer.mozilla.org/es/docs/Web/HTML/Element/a" target="_blank">Documentación MDN</a></li>
+                    <li><a href="https://www.w3schools.com/html/html_links.asp" target="_blank">Tutorial W3Schools</a></li>
+                    <li><a href="https://html.com/anchors-links/" target="_blank">Guía HTML.com</a></li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Tutorial de Hipervínculos HTML. Todos los derechos reservados.</p>
+            <p>Este es un ejemplo educativo para aprender a crear enlaces en HTML.</p>
+        </div>
+    </footer>
+    <a href="index.html" target="_blank">index.html</a>
+</body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estructura Básica de HTML</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #3498db;
+        }
+        
+        .content {
+            padding: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        h3 {
+            color: #3498db;
+            margin: 15px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .code-block {
+            background-color: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .tag {
+            color: #f92672;
+        }
+        
+        .attribute {
+            color: #a6e22e;
+        }
+        
+        .value {
+            color: #e6db74;
+        }
+        
+        .comment {
+            color: #75715e;
+        }
+        
+        .example {
+            background-color: #f9f9f9;
+            border-left: 4px solid #3498db;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .interactive {
+            background-color: #e8f4fc;
+            border: 1px solid #3498db;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        
+        .interactive h3 {
+            margin-top: 0;
+        }
+        
+        .visual-example {
+            border: 1px dashed #3498db;
+            padding: 15px;
+            margin: 15px 0;
+            background-color: #f0f8ff;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        .note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 15px 0;
+        }
+        
+        .tip {
+            background-color: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Estructura Básica de HTML</h1>
+            <p class="subtitle">Aprende los fundamentos de la creación de páginas web</p>
+        </header>
+        
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#doctype">DOCTYPE</a></li>
+                <li><a href="#html">Elemento HTML</a></li>
+                <li><a href="#head">HEAD</a></li>
+                <li><a href="#body">BODY</a></li>
+                <li><a href="#ejemplo-completo">Ejemplo Completo</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <main>
+                <section id="introduccion">
+                    <h2>Introducción a HTML</h2>
+                    <p>HTML (HyperText Markup Language) es el lenguaje estándar para crear páginas web. Describe la estructura de una página web mediante el uso de elementos o "etiquetas".</p>
+                    
+                    <div class="tip">
+                        <p><strong>Tip:</strong> HTML no es un lenguaje de programación, sino un lenguaje de marcado que define la estructura de tu contenido.</p>
+                    </div>
+                    
+                    <p>La estructura básica de un documento HTML consiste en varios elementos esenciales que forman la base de cualquier página web.</p>
+                </section>
+                
+                <section id="doctype">
+                    <h2>1. Declaración DOCTYPE</h2>
+                    <p>La declaración <code>&lt;!DOCTYPE html&gt;</code> define que el documento es HTML5. Esta declaración debe ser la primera línea en tu documento HTML.</p>
+                    
+                    <div class="code-block">
+                        <span class="tag">&lt;!DOCTYPE html&gt;</span>
+                    </div>
+                    
+                    <div class="note">
+                        <p><strong>Nota:</strong> En versiones anteriores de HTML, la declaración DOCTYPE era más compleja. En HTML5 se simplificó a esta forma.</p>
+                    </div>
+                </section>
+                
+                <section id="html">
+                    <h2>2. Elemento HTML</h2>
+                    <p>El elemento <code>&lt;html&gt;</code> es el contenedor principal de toda la página HTML. Todos los demás elementos deben estar dentro de este elemento.</p>
+                    
+                    <div class="code-block">
+                        <span class="tag">&lt;html</span> <span class="attribute">lang</span>=<span class="value">"es"</span><span class="tag">&gt;</span><br>
+                        &nbsp;&nbsp;<span class="comment">&lt;!-- Todo el contenido de la página va aquí --&gt;</span><br>
+                        <span class="tag">&lt;/html&gt;</span>
+                    </div>
+                    
+                    <p>El atributo <code>lang</code> especifica el idioma del documento, lo que ayuda a los motores de búsqueda y navegadores.</p>
+                </section>
+                
+                <section id="head">
+                    <h2>3. Elemento HEAD</h2>
+                    <p>El elemento <code>&lt;head&gt;</code> contiene metainformación sobre el documento HTML. Esta información no se muestra directamente en la página web.</p>
+                    
+                    <div class="code-block">
+                        <span class="tag">&lt;head&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;meta</span> <span class="attribute">charset</span>=<span class="value">"UTF-8"</span><span class="tag">&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;meta</span> <span class="attribute">name</span>=<span class="value">"viewport"</span> <span class="attribute">content</span>=<span class="value">"width=device-width, initial-scale=1.0"</span><span class="tag">&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;title&gt;</span>Mi Página Web<span class="tag">&lt;/title&gt;</span><br>
+                        <span class="tag">&lt;/head&gt;</span>
+                    </div>
+                    
+                    <h3>Elementos comunes dentro del HEAD:</h3>
+                    <ul>
+                        <li><strong>&lt;title&gt;</strong>: Define el título de la página (aparece en la pestaña del navegador)</li>
+                        <li><strong>&lt;meta&gt;</strong>: Proporciona metadatos como la codificación de caracteres y la configuración de la vista</li>
+                        <li><strong>&lt;link&gt;</strong>: Enlaza recursos externos como hojas de estilo CSS</li>
+                        <li><strong>&lt;style&gt;</strong>: Contiene reglas CSS para la página</li>
+                    </ul>
+                </section>
+                
+                <section id="body">
+                    <h2>4. Elemento BODY</h2>
+                    <p>El elemento <code>&lt;body&gt;</code> contiene todo el contenido visible de la página web, como texto, imágenes, enlaces, etc.</p>
+                    
+                    <div class="code-block">
+                        <span class="tag">&lt;body&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span>Mi Primera Página Web<span class="tag">&lt;/h1&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span>Este es un párrafo de ejemplo.<span class="tag">&lt;/p&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;a</span> <span class="attribute">href</span>=<span class="value">"https://www.ejemplo.com"</span><span class="tag">&gt;</span>Este es un enlace<span class="tag">&lt;/a&gt;</span><br>
+                        <span class="tag">&lt;/body&gt;</span>
+                    </div>
+                    
+                    <div class="interactive">
+                        <h3>Ejemplo Interactivo</h3>
+                        <p>Modifica el contenido del BODY a continuación para ver cómo cambia:</p>
+                        <div class="visual-example" id="body-example">
+                            <h1 id="example-title">Mi Primera Página Web</h1>
+                            <p id="example-paragraph">Este es un párrafo de ejemplo.</p>
+                            <a href="https://www.ejemplo.com" id="example-link">Este es un enlace</a>
+                        </div>
+                        
+                        <div style="margin-top: 15px;">
+                            <label for="title-input">Título:</label>
+                            <input type="text" id="title-input" value="Mi Primera Página Web" style="width: 100%; padding: 5px; margin: 5px 0;">
+                            
+                            <label for="paragraph-input">Párrafo:</label>
+                            <input type="text" id="paragraph-input" value="Este es un párrafo de ejemplo." style="width: 100%; padding: 5px; margin: 5px 0;">
+                            
+                            <button onclick="updateExample()" style="padding: 8px 15px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer;">Actualizar Ejemplo</button>
+                        </div>
+                    </div>
+                </section>
+                
+                <section id="ejemplo-completo">
+                    <h2>Estructura Completa de HTML</h2>
+                    <p>Ahora veamos cómo se combinan todos estos elementos para formar la estructura básica completa de un documento HTML:</p>
+                    
+                    <div class="code-block">
+                        <span class="tag">&lt;!DOCTYPE html&gt;</span><br>
+                        <span class="tag">&lt;html</span> <span class="attribute">lang</span>=<span class="value">"es"</span><span class="tag">&gt;</span><br>
+                        <span class="tag">&lt;head&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;meta</span> <span class="attribute">charset</span>=<span class="value">"UTF-8"</span><span class="tag">&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;meta</span> <span class="attribute">name</span>=<span class="value">"viewport"</span> <span class="attribute">content</span>=<span class="value">"width=device-width, initial-scale=1.0"</span><span class="tag">&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;title&gt;</span>Mi Página Web<span class="tag">&lt;/title&gt;</span><br>
+                        <span class="tag">&lt;/head&gt;</span><br>
+                        <span class="tag">&lt;body&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;h1&gt;</span>Bienvenido a mi página web<span class="tag">&lt;/h1&gt;</span><br>
+                        &nbsp;&nbsp;<span class="tag">&lt;p&gt;</span>Este es un ejemplo de la estructura básica de HTML.<span class="tag">&lt;/p&gt;</span><br>
+                        <span class="tag">&lt;/body&gt;</span><br>
+                        <span class="tag">&lt;/html&gt;</span>
+                    </div>
+                    
+                    <div class="tip">
+                        <p><strong>Consejo:</strong> Siempre cierra tus etiquetas correctamente y mantén una indentación consistente para que tu código sea más legible.</p>
+                    </div>
+                </section>
+            </main>
+            
+            <aside>
+                <section>
+                    <h2>Elementos HTML Comunes</h2>
+                    <h3>Encabezados</h3>
+                    <p>Los encabezados van desde &lt;h1&gt; (más importante) hasta &lt;h6&gt; (menos importante).</p>
+                    
+                    <h3>Párrafos</h3>
+                    <p>El elemento &lt;p&gt; define un párrafo de texto.</p>
+                    
+                    <h3>Enlaces</h3>
+                    <p>El elemento &lt;a&gt; crea un enlace a otra página o recurso.</p>
+                    
+                    <h3>Imágenes</h3>
+                    <p>El elemento &lt;img&gt; inserta una imagen en la página.</p>
+                    
+                    <h3>Listas</h3>
+                    <p>HTML soporta listas ordenadas (&lt;ol&gt;) y no ordenadas (&lt;ul&gt;).</p>
+                </section>
+                
+                <section>
+                    <h2>Atributos Importantes</h2>
+                    <h3>id</h3>
+                    <p>Identifica un elemento de forma única en la página.</p>
+                    
+                    <h3>class</h3>
+                    <p>Agrupa elementos para aplicarles estilos CSS comunes.</p>
+                    
+                    <h3>src</h3>
+                    <p>Especifica la fuente de elementos como imágenes o scripts.</p>
+                    
+                    <h3>href</h3>
+                    <p>Define la dirección URL de un enlace.</p>
+                    
+                    <h3>alt</h3>
+                    <p>Proporciona texto alternativo para imágenes.</p>
+                </section>
+            </aside>
+        </div>
+        
+        <footer>
+            <p>© 2023 Estructura Básica de HTML - Tutorial para principiantes</p>
+            <p>Este es un ejemplo educativo. Puedes usar este código como base para tus proyectos.</p>
+        </footer>
+    </div>
+    
+    <script>
+        function updateExample() {
+            const titleInput = document.getElementById('title-input');
+            const paragraphInput = document.getElementById('paragraph-input');
+            
+            const exampleTitle = document.getElementById('example-title');
+            const exampleParagraph = document.getElementById('example-paragraph');
+            
+            exampleTitle.textContent = titleInput.value;
+            exampleParagraph.textContent = paragraphInput.value;
+        }
+    </script>
+    <a href="index.html" target="_blank">index.html</a>
+</body>
+</html>

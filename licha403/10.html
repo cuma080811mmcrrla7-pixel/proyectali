@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insertar Videos en HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .ejemplo {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        code {
+            background: #2c3e50;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            display: block;
+            overflow-x: auto;
+            margin: 10px 0;
+            font-family: monospace;
+        }
+        
+        video {
+            max-width: 100%;
+            margin: 10px 0;
+            border: 2px solid #3498db;
+            border-radius: 5px;
+        }
+        
+        .nota {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        
+        .tip {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-left: 4px solid #17a2b8;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Insertar Videos en HTML</h1>
+    
+    <h2>Método básico con la etiqueta &lt;video&gt;</h2>
+    <div class="ejemplo">
+        <strong>Código mínimo:</strong>
+        <code>
+&lt;video src="mi-video.mp4" controls&gt;&lt;/video&gt;
+        </code>
+        
+        <strong>Resultado:</strong><br>
+        <video controls style="background-color: #000;">
+            <source src="#" type="video/mp4">
+            Tu navegador no soporta el elemento video.
+        </video>
+        <p><em>Nota: Este es un ejemplo, el video no se reproducirá</em></p>
+    </div>
+    
+    <h2>Etiqueta completa con opciones</h2>
+    <div class="ejemplo">
+        <code>
+&lt;video width="640" height="360" controls autoplay muted&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.webm" type="video/webm"&gt;
+    Tu navegador no soporta el elemento video.
+&lt;/video&gt;
+        </code>
+    </div>
+    
+    <h2>Atributos importantes</h2>
+    <div class="ejemplo">
+        <ul>
+            <li><strong>controls</strong> - Muestra controles de reproducción</li>
+            <li><strong>autoplay</strong> - Reproduce automáticamente</li>
+            <li><strong>muted</strong> - Silencia el video</li>
+            <li><strong>loop</strong> - Repite el video infinitamente</li>
+            <li><strong>width</strong> y <strong>height</strong> - Tamaño del video</li>
+            <li><strong>poster</strong> - Imagen que se muestra antes de reproducir</li>
+        </ul>
+    </div>
+    
+    <h2>Ejemplo con poster y múltiples formatos</h2>
+    <div class="ejemplo">
+        <code>
+&lt;video width="400" controls poster="imagen-portada.jpg"&gt;
+    &lt;source src="video.mp4" type="video/mp4"&gt;
+    &lt;source src="video.ogg" type="video/ogg"&gt;
+    Tu navegador no soporta videos HTML5.
+&lt;/video&gt;
+        </code>
+    </div>
+    
+    <h2>Insertar video de YouTube</h2>
+    <div class="ejemplo">
+        <p>Usa iframe para videos de YouTube:</p>
+        <code>
+&lt;iframe width="560" height="315" 
+src="https://www.youtube.com/embed/CODIGO_DEL_VIDEO" 
+frameborder="0" allowfullscreen&gt;
+&lt;/iframe&gt;
+        </code>
+        
+        <strong>Ejemplo real:</strong><br>
+        <iframe width="100%" height="315" src="video.mp4" frameborder="0" allowfullscreen></iframe>
+    </div>
+    
+    <h2>Video con autoplay silenciado</h2>
+    <div class="ejemplo">
+        <code>
+&lt;video autoplay muted loop&gt;
+    &lt;source src="video-fondo.mp4" type="video/mp4"&gt;
+&lt;/video&gt;
+        </code>
+        <p><em>Útil para videos de fondo</em></p>
+    </div>
+    
+    <div class="tip">
+        <strong>Tip:</strong> Siempre incluye múltiples formatos (MP4, WebM, OGG) para mayor compatibilidad entre navegadores.
+    </div>
+    
+    <div class="nota">
+        <strong>Nota importante:</strong> Los videos autoplay generalmente requieren estar muted para funcionar en la mayoría de navegadores modernos.
+    </div>
+    
+    <h2>Formatos de video recomendados</h2>
+    <div class="ejemplo">
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <th>Formato</th>
+                <th>Extensión</th>
+                <th>Compatibilidad</th>
+            </tr>
+            <tr>
+                <td>MP4</td>
+                <td>.mp4</td>
+                <td>Excelente (todos los navegadores modernos)</td>
+            </tr>
+            <tr>
+                <td>WebM</td>
+                <td>.webm</td>
+                <td>Buena (Chrome, Firefox, Edge)</td>
+            </tr>
+            <tr>
+                <td>OGG</td>
+                <td>.ogg</td>
+                <td>Limitada (Firefox, Chrome)</td>
+            </tr>
+        </table>
+    </div>
+    <a href="index.html" target="_blank">index.html</a>
+</body>
+</html>

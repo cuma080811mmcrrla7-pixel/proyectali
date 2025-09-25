@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas Ordenadas en HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f0f8ff;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .ejemplo {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        code {
+            background: #2c3e50;
+            color: white;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        
+        .lista-ejemplo {
+            background: #ecf0f1;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Listas Ordenadas en HTML</h1>
+    
+    <h2>¿Qué es una lista ordenada?</h2>
+    <p>Una lista ordenada muestra elementos en un orden específico, normalmente con números.</p>
+    
+    <h2>Sintaxis básica</h2>
+    <p>Se crea con la etiqueta <code>&lt;ol&gt;</code> y cada elemento con <code>&lt;li&gt;</code>:</p>
+    
+    <div class="ejemplo">
+        <strong>Código:</strong><br>
+        <code>
+            &lt;ol&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Primer elemento&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Segundo elemento&lt;/li&gt;<br>
+            &nbsp;&nbsp;&lt;li&gt;Tercer elemento&lt;/li&gt;<br>
+            &lt;/ol&gt;
+        </code>
+        
+        <div class="lista-ejemplo">
+            <strong>Resultado:</strong>
+            <ol>
+                <li>Primer elemento</li>
+                <li>Segundo elemento</li>
+                <li>Tercer elemento</li>
+            </ol>
+        </div>
+    </div>
+    
+    <h2>Tipos de numeración</h2>
+    <p>Puedes cambiar el tipo con el atributo <code>type</code>:</p>
+    
+    <div class="ejemplo">
+        <p><code>&lt;ol type="A"&gt;</code> - Letras mayúsculas</p>
+        <ol type="A">
+            <li>Elemento A</li>
+            <li>Elemento B</li>
+        </ol>
+        
+        <p><code>&lt;ol type="a"&gt;</code> - Letras minúsculas</p>
+        <ol type="a">
+            <li>Elemento a</li>
+            <li>Elemento b</li>
+        </ol>
+        
+        <p><code>&lt;ol type="I"&gt;</code> - Números romanos</p>
+        <ol type="I">
+            <li>Elemento I</li>
+            <li>Elemento II</li>
+        </ol>
+    </div>
+    
+    <h2>Empezar desde un número específico</h2>
+    <p>Usa el atributo <code>start</code>:</p>
+    
+    <div class="ejemplo">
+        <code>&lt;ol start="5"&gt;</code>
+        <ol start="5">
+            <li>Elemento 5</li>
+            <li>Elemento 6</li>
+        </ol>
+    </div>
+    
+    <h2>Ejemplo práctico</h2>
+    <div class="ejemplo">
+        <strong>Receta simple:</strong>
+        <ol>
+            <li>Mezclar los ingredientes secos</li>
+            <li>Agregar los líquidos</li>
+            <li>Hornear por 30 minutos</li>
+            <li>Dejar enfriar</li>
+        </ol>
+    </div>
+    <a href="index.html" target="_blank">index.html</a>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insertar Audio en HTML</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+        
+        .ejemplo {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            border-left: 4px solid #e74c3c;
+        }
+        
+        code {
+            background: #2c3e50;
+            color: white;
+            padding: 12px;
+            border-radius: 5px;
+            display: block;
+            overflow-x: auto;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        audio {
+            width: 100%;
+            margin: 15px 0;
+        }
+        
+        .nota {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-left: 4px solid #ffc107;
+            margin: 15px 0;
+        }
+        
+        .tip {
+            background-color: #d1ecf1;
+            padding: 15px;
+            border-left: 4px solid #17a2b8;
+            margin: 15px 0;
+        }
+        
+        .formatos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 15px 0;
+        }
+        
+        .formato-item {
+            background: #ecf0f1;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Insertar Audio en HTML</h1>
+    
+    <h2>Método básico con la etiqueta &lt;audio&gt;</h2>
+    <div class="ejemplo">
+        <strong>Código mínimo:</strong>
+        <code>
+&lt;audio src="mi-audio.mp3" controls&gt;&lt;/audio&gt;
+        </code>
+        
+        <strong>Resultado:</strong><br>
+        <audio controls>
+            <source src="#" type="audio/mpeg">
+            Tu navegador no soporta el elemento audio.
+        </audio>
+        <p><em>Nota: Este es un ejemplo, el audio no se reproducirá</em></p>
+    </div>
+    
+    <h2>Etiqueta completa con múltiples formatos</h2>
+    <div class="ejemplo">
+        <code>
+&lt;audio controls&gt;
+    &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+    &lt;source src="audio.ogg" type="audio/ogg"&gt;
+    &lt;source src="audio.wav" type="audio/wav"&gt;
+    Tu navegador no soporta el elemento audio.
+&lt;/audio&gt;
+        </code>
+    </div>
+    
+    <h2>Atributos importantes</h2>
+    <div class="ejemplo">
+        <ul>
+            <li><strong>controls</strong> - Muestra controles de reproducción</li>
+            <li><strong>autoplay</strong> - Reproduce automáticamente</li>
+            <li><strong>muted</strong> - Silencia el audio</li>
+            <li><strong>loop</strong> - Repite el audio infinitamente</li>
+            <li><strong>preload</strong> - Precarga el audio (auto, metadata, none)</li>
+        </ul>
+    </div>
+    
+    <h2>Ejemplos prácticos</h2>
+    
+    <div class="ejemplo">
+        <h3>Audio con autoplay y loop (música de fondo)</h3>
+        <code>
+&lt;audio autoplay loop muted&gt;
+    &lt;source src="musica-fondo.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+        </code>
+    </div>
+    
+    <div class="ejemplo">
+        <h3>Audio sin controles visibles (para programar)</h3>
+        <code>
+&lt;audio id="miAudio"&gt;
+    &lt;source src="sonido.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+&lt;button onclick="document.getElementById('miAudio').play()"&gt;
+    Reproducir Sonido
+&lt;/button&gt;
+        </code>
+    </div>
+    
+    <h2>Formatos de audio compatibles</h2>
+    <div class="formatos">
+        <div class="formato-item">
+            <strong>MP3</strong><br>
+            .mp3<br>
+            ✅ Todos los navegadores
+        </div>
+        <div class="formato-item">
+            <strong>WAV</strong><br>
+            .wav<br>
+            ✅ Buena compatibilidad
+        </div>
+        <div class="formato-item">
+            <strong>OGG</strong><br>
+            .ogg<br>
+            ⚠️ Firefox, Chrome
+        </div>
+    </div>
+    
+    <h2>Ejemplo real funcional</h2>
+    <div class="ejemplo">
+        <p>Reproduce este audio de ejemplo (sonido de notificación):</p>
+        <audio controls>
+            <source src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio HTML5.
+        </audio>
+        
+        <code>
+&lt;audio controls&gt;
+    &lt;source src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" type="audio/mpeg"&gt;
+    Tu navegador no soporta audio HTML5.
+&lt;/audio&gt;
+        </code>
+    </div>
+    
+    <h2>Audio con JavaScript</h2>
+    <div class="ejemplo">
+        <p>Controla el audio con botones:</p>
+        
+        <audio id="audioEjemplo">
+            <source src="https://www.soundjay.com/buttons/sounds/beep-07.mp3" type="audio/mpeg">
+        </audio>
+        
+        <button onclick="document.getElementById('audioEjemplo').play()">▶️ Reproducir</button>
+        <button onclick="document.getElementById('audioEjemplo').pause()">⏸️ Pausar</button>
+        <button onclick="document.getElementById('audioEjemplo').volume += 0.1">🔊 Subir Volumen</button>
+        <button onclick="document.getElementById('audioEjemplo').volume -= 0.1">🔉 Bajar Volumen</button>
+        
+        <code>
+&lt;audio id="audioEjemplo"&gt;
+    &lt;source src="sonido.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+
+&lt;button onclick="document.getElementById('audioEjemplo').play()"&gt;
+    Reproducir
+&lt;/button&gt;
+
+&lt;button onclick="document.getElementById('audioEjemplo').pause()"&gt;
+    Pausar
+&lt;/button&gt;
+        </code>
+    </div>
+    
+    <div class="tip">
+        <strong>Consejo:</strong> Siempre incluye el mensaje "Tu navegador no soporta el elemento audio" para usuarios con navegadores antiguos.
+    </div>
+    
+    <div class="nota">
+        <strong>Nota importante:</strong> Los audios con autoplay pueden estar bloqueados por algunos navegadores hasta que el usuario interactúe con la página.
+    </div>
+    <a href="index.html" target="_blank">index.html</a>
+</body>
+</html>
